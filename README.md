@@ -2,6 +2,8 @@
 
 **Sydney balloon styling, custom installations, and event decorations.**
 
+🔗 **Live Website:** [https://lilyballoonart.com.au](https://lilyballoonart.com.au)
+
 Lily Balloon Art is the official brand website and product showcase for a Sydney-based creative balloon artistry business, built to present event portfolios and streamline customer quote enquiries.
 
 > *This repository is a public product showcase. Application source code is maintained privately by [ELoWorks](https://github.com/elo-works).*
