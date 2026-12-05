@@ -7,8 +7,6 @@
 
 Lily Balloon Art is a Sydney-based creative balloon artistry business serving the **Hills District, Parramatta, North Shore, and Inner West** (with pickup by appointment in **Baulkham Hills, NSW**).
 
-> *This repository is a public product showcase. Application source code is maintained privately by [ELoWorks](https://github.com/elo-works).*
-
 ---
 
 ## Services & Offerings
